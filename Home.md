@@ -2,7 +2,7 @@
 
 - Install docker toolbox
 ```
-brew cask install dockertoolbox
+brew cask install docker-toolbox
 ```
 
 - Create docker machine
